@@ -1,6 +1,4 @@
-# Invisible Unicode Character Indicators
-
-## Why make invisible characters visible?
+### Why make invisible characters visible?
 
 Unicode contains hundreds of characters that produce no visible output on screen. They were designed for legitimate purposes — controlling text direction, joining or separating graphemes, marking typographic variants — but attackers exploit them precisely because **humans cannot see what machines process**. It's invisible ink that only the compiler reads.
 
